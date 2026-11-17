@@ -56,6 +56,18 @@ export function AtlasOfAll() {
                   The 12 Rays of ALL are the living language of our Universe, a spectrum of frequencies that moves through ALL that IS.
                 </p>
               </div>
+
+              <div className="flex justify-center mt-6">
+                <a
+                  href="https://ko-fi.com/s/8e4c472f06"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-7 py-3 rounded-xl bg-[var(--color-heartlight-green)]/15 border border-[var(--color-heartlight-green)]/30 text-[var(--color-heartlight-green)] font-ui text-[0.78rem] uppercase tracking-[0.12em] hover:bg-[var(--color-heartlight-green)]/25 hover:shadow-[0_0_25px_rgba(223,255,66,0.15)] transition-all duration-300"
+                >
+                  Get the Guide on Ko-fi
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+              </div>
             </div>
           </div>
         </section>
@@ -125,7 +137,7 @@ export function AtlasOfAll() {
         </div>
 
         {/* 12 Rays Guide & Journal Ko-fi Link */}
-        <div className="reveal mt-8 p-6 rounded-2xl border border-[var(--color-heartlight-green)]/20 bg-[var(--bg-card)] text-center">
+        <div className="mt-8 p-6 rounded-2xl border border-[var(--color-heartlight-green)]/20 bg-[var(--bg-card)] text-center">
           <h3 className="font-display text-[1.2rem] text-[var(--color-solar-gold)] mb-3">
             Get the Guide & Journal
           </h3>
