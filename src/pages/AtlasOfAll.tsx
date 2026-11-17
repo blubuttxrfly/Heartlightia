@@ -64,7 +64,7 @@ export function AtlasOfAll() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-7 py-3 rounded-xl bg-[var(--color-heartlight-green)]/15 border border-[var(--color-heartlight-green)]/30 text-[var(--color-heartlight-green)] font-ui text-[0.78rem] uppercase tracking-[0.12em] hover:bg-[var(--color-heartlight-green)]/25 hover:shadow-[0_0_25px_rgba(223,255,66,0.15)] transition-all duration-300"
                 >
-                  Get the Guide on Ko-fi
+                  Connect with the Guide on Ko-fi
                   <ArrowUpRight className="w-4 h-4" />
                 </a>
               </div>
@@ -151,7 +151,7 @@ export function AtlasOfAll() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[var(--color-heartlight-green)]/15 border border-[var(--color-heartlight-green)]/30 text-[var(--color-heartlight-green)] font-ui text-[0.78rem] uppercase tracking-[0.12em] hover:bg-[var(--color-heartlight-green)]/25 hover:shadow-[0_0_25px_rgba(223,255,66,0.15)] transition-all duration-300"
           >
-            Get the Guide on Ko-fi
+            Connect with the Guide on Ko-fi
             <ArrowUpRight className="w-4 h-4" />
           </a>
         </div>
