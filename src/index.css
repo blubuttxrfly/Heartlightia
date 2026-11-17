@@ -245,6 +245,26 @@ body {
   animation: ray-breathe 8s ease-in-out infinite;
 }
 
+/* ── Ray Text: theme-aware for near-white Rays (Omni, Elemental, ALL) ── */
+.ray-text-omni {
+  color: var(--color-ray-omni);
+}
+html[data-theme="light"] .ray-text-omni {
+  color: var(--color-ray-700);
+}
+.ray-text-elemental {
+  color: #a5f3fc;
+}
+html[data-theme="light"] .ray-text-elemental {
+  color: #1a6bb5;
+}
+.ray-text-all {
+  color: #e8d4ff;
+}
+html[data-theme="light"] .ray-text-all {
+  color: var(--color-ray-700);
+}
+
 /* ── Reduced Motion ── */
 @media (prefers-reduced-motion: reduce) {
   .animate-aura-pulse,
