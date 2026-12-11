@@ -35,7 +35,7 @@ export interface SacredLedger {
 //
 // Entry categories you might use:
 //   'Sovereign Supporter' | 'Heartlightian Co-Creator' | 'Heartlight Exchange'
-//   'Sanctuary Operations' | 'Mutual Aid' | 'Earth Initiatives'
+//   'Sanctuary Operations' | 'Mutual Aid' | 'Healing Earth Initiatives'
 // ═══════════════════════════════════════════════════════════
 
 export const SACRED_LEDGER: SacredLedger = {

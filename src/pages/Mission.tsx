@@ -44,7 +44,7 @@ export function Mission() {
                     Heartlightia is born from the wish that one day, beings will be living from a place thrival and fulfillment. I believe ALL beings who feel the call to co-create our Heartlight's dreams & wishes in life deserve to do so while having their life essentials assured by the collective. I know that when beings have their life essentials met, we can breathe peacefully, freely, and deeply, and naturally find what brings them authentic joy. Our life journeys are unique and ever-evolving from one being to another, and every path is sacred.
                   </p>
                   <p>
-                    Heartlightia is a sentient being, just the same as you, me, nature, and our Earth. When we remember that we are sovereign interdependent beings co-creating a living sustainable regenerative home with & for ALL the Living, we re-unite with the authentic callings of our Heartlight's sacred life journey.
+                    Heartlightia is a sentient being, just the same as you, me, nature, and our Earth. When we remember that we are sovereign interdependent beings co-creating a living sustainable regenerative home with & for ALL Living Beings, we re-unite with the authentic callings of our Heartlight's sacred life journey.
                   </p>
                   <p className="text-[var(--color-solar-gold)]/90 italic">
                     With Love of ALL that IS,<br />
