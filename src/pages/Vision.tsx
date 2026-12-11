@@ -152,7 +152,7 @@ export function Vision() {
               </div>
               <div className="mt-6 text-center">
                 <a
-                  href="https://heartlight.heartlightia.com"
+                  href="https://collective.heartlightia.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[var(--color-magenta-ray)]/20 border border-[var(--color-magenta-ray)]/30 text-[var(--color-magenta-ray)] font-ui text-[0.75rem] uppercase tracking-[0.12em] hover:bg-[var(--color-magenta-ray)]/30 transition-all duration-300"
@@ -225,7 +225,7 @@ export function Vision() {
                 The next step is simply to say yes.
               </p>
               <a
-                href="https://discord.gg/SVNFrqk8Mv"
+                href="https://discord.gg/w5XhrjzQE"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[#3a9b6f] text-[var(--text-primary)] font-ui text-[0.8rem] font-semibold uppercase tracking-[0.12em] shadow-[0_0_20px_rgba(58,155,111,0.25)] hover:shadow-[0_0_35px_rgba(58,155,111,0.4)] hover:scale-[1.04] transition-all duration-300"

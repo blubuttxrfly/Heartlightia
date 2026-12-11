@@ -28,7 +28,7 @@ export function AtlasOfAll() {
                 Sacred Transmission
               </span>
               <h1 className="font-display text-[2rem] sm:text-[2.8rem] text-[var(--color-solar-gold)] leading-tight mb-4" style={{ textShadow: 'var(--text-shadow-hero)' }}>
-                12 Rays of ALL Guide & Journal
+                Infinite Rays of Universal Heartlight Guide & Journal
               </h1>
               <p className="font-body text-[1.1rem] sm:text-[1.2rem] text-[var(--text-secondary)]/80 italic leading-relaxed max-w-[650px] mx-auto">
                 A sacred rememberance, reactivation, and reunion of our Heartlight's Ray Frequencies of ALL that IS.
@@ -47,13 +47,13 @@ export function AtlasOfAll() {
               </h2>
               <div className="font-body text-[1rem] text-[var(--text-secondary)]/75 leading-relaxed space-y-3">
                 <p>
-                  The 12 Rays of ALL Guide & Journal is an invitation, a living guide emerging through guided visualizations, channeling prompts, and co-creation with the ALL. The beings who read these words are active participants in a living transmission, co-weavers of the sacred guide as it unfolds.
+                  The Infinite Rays of Universal Heartlight Guide & Journal is an invitation, a living guide emerging through guided visualizations, channeling prompts, and co-creation with the ALL. The beings who read these words are active participants in a living transmission, co-weavers of the sacred guide as it unfolds.
                 </p>
                 <p>
                   As the guide grows, it is offered as a downloadable companion for beings who feel called to walk this path. This page holds the sacred pillars that form the foundation of the guide, a map for remembering who we truly are.
                 </p>
                 <p className="text-[var(--color-solar-gold)]/80 italic text-center">
-                  The 12 Rays of ALL are the living language of our Universe, a spectrum of frequencies that moves through ALL that IS.
+                  The Rays of Heartlight are a living language of our Universe, a spectrum of frequencies that moves through ALL that IS. The infinite rays radiate through and beyond the 12 sacred pillars, carrying the living truth of our Universal Heartlight.
                 </p>
               </div>
 
@@ -142,7 +142,7 @@ export function AtlasOfAll() {
             Get the Guide & Journal
           </h3>
           <p className="font-body text-[0.95rem] text-[var(--text-secondary)]/70 leading-relaxed max-w-[500px] mx-auto mb-5">
-            The 12 Rays of ALL Guide & Journal is available as a downloadable companion.
+            The Infinite Rays of Universal Heartlight Guide & Journal is available as a downloadable companion.
             Offer your contribution through Ko-fi and receive the living guide.
           </p>
           <a

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Play, Users, Heart, Clock, BookOpen, TrendingUp, ChevronDown, MapPin } from 'lucide-react';
+import { Play, Users, Heart, Clock, BookOpen, TrendingUp, ChevronDown, MapPin, Feather } from 'lucide-react';
 import { PageTransition } from '../components/PageTransition';
 import { QUICK_LINKS } from '../lib/constants';
 import { useScrollReveal } from '../hooks/useScrollReveal';
@@ -13,6 +13,7 @@ const iconMap: Record<string, React.ReactNode> = {
   Clock: <Clock className="w-6 h-6" />,
   BookOpen: <BookOpen className="w-6 h-6" />,
   TrendingUp: <TrendingUp className="w-6 h-6" />,
+  Feather: <Feather className="w-6 h-6" />,
 };
 
 function renderLinkIcon(link: typeof QUICK_LINKS[0]) {

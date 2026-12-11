@@ -1,7 +1,7 @@
 export type PageRoute =
   | '/'
   | '/mission'
-  | '/12-rays-guide-and-journal'
+  | '/infinite-rays-guide'
   | '/magikademy'
   | '/vision'
   | '/broadcast'

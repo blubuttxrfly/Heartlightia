@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import { Suspense, lazy } from 'react';
 import { ThemeProvider } from './components/ThemeProvider';
@@ -25,7 +25,8 @@ function AnimatedRoutes() {
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Home />} />
         <Route path="/mission" element={<Mission />} />
-        <Route path="/12-rays-guide-and-journal" element={<AtlasOfAll />} />
+        <Route path="/infinite-rays-guide" element={<AtlasOfAll />} />
+        <Route path="/12-rays-guide-and-journal" element={<Navigate to="/infinite-rays-guide" replace />} />
         <Route path="/magikademy" element={<Magikademy />} />
         <Route path="/vision" element={<Vision />} />
         <Route path="/broadcast" element={<Broadcast />} />

@@ -58,7 +58,7 @@ export function Footer() {
               </a>
             ))}
             <a
-              href="https://heartlight.heartlightia.com"
+              href="https://collective.heartlightia.com"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-xl bg-[var(--color-ray-400)]/15 border border-[var(--color-ray-400)]/25 flex items-center justify-center hover:bg-[var(--color-solar-gold)]/10 hover:border-[var(--color-solar-gold)]/30 transition-all duration-300"
@@ -71,11 +71,11 @@ export function Footer() {
               />
             </a>
             <a
-              href="https://hut.heartlightia.com"
+              href="https://uhs.heartlightia.com"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-xl bg-[var(--color-ray-400)]/15 border border-[var(--color-ray-400)]/25 flex items-center justify-center hover:bg-[var(--color-solar-gold)]/10 hover:border-[var(--color-solar-gold)]/30 transition-all duration-300"
-              aria-label="Heartlight Time & Tools"
+              aria-label="Universal Heartlight System"
             >
               <img
                 src="/heartlightia-app-icon.png"

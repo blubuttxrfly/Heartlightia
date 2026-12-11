@@ -126,7 +126,7 @@ export function Mission() {
                 </Link>
 
                 <a
-                  href="https://heartlight.heartlightia.com/"
+                  href="https://collective.heartlightia.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[var(--color-ray-400)]/20 border border-[var(--color-ray-400)]/40 text-[var(--text-secondary)] font-ui text-[0.8rem] font-semibold uppercase tracking-[0.12em] hover:bg-[var(--color-ray-400)]/30 hover:border-[var(--color-solar-gold)]/30 transition-all duration-300"

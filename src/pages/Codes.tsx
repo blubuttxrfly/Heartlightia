@@ -118,8 +118,8 @@ export function Codes() {
                 Each Code is held by a Ray frequency. Together they form the sacred container
                 within which every exchange on Heartlightia flows, serving the Greatest & Highest Good of ALL that IS.
               </p>
-              <a href="https://heartlightia.com/12-rays-guide-and-journal" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[var(--color-solar-gold)]/60 hover:text-[var(--color-solar-gold)] text-[0.8rem] mt-4 transition-colors">
-                <BookOpen className="w-4 h-4" /> Explore the 12 Rays of ALL Guide & Journal
+              <a href="https://rays.heartlightia.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[var(--color-solar-gold)]/60 hover:text-[var(--color-solar-gold)] text-[0.8rem] mt-4 transition-colors">
+                <BookOpen className="w-4 h-4" /> Explore the Infinite Rays of Universal Heartlight Guide & Journal
               </a>
             </motion.div>
           </div>

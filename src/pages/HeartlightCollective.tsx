@@ -137,7 +137,7 @@ export function HeartlightCollective() {
 
               <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
                 <a
-                  href="https://heartlight.heartlightia.com"
+                  href="https://collective.heartlightia.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[#dfff42] text-[var(--color-magenta-ray)] font-ui text-[0.8rem] font-semibold uppercase tracking-[0.12em] shadow-[0_0_20px_rgba(223,255,66,0.3)] hover:shadow-[0_0_35px_rgba(223,255,66,0.5)] hover:scale-[1.02] transition-all duration-500 ease-out"
@@ -149,7 +149,7 @@ export function HeartlightCollective() {
                 </a>
 
                 <a
-                  href="https://heartlight.heartlightia.com/create-profile"
+                  href="https://collective.heartlightia.com/create-profile"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[var(--color-magenta-ray)]/20 border border-[var(--color-magenta-ray)]/30 text-[var(--color-magenta-ray)] font-ui text-[0.8rem] font-semibold uppercase tracking-[0.12em] hover:bg-[var(--color-magenta-ray)]/30 transition-all duration-500 ease-out"
@@ -203,7 +203,7 @@ export function HeartlightCollective() {
                   trade, gift, and scholarship. Beings offer their gifts and receive what calls to them.
                 </p>
                 <a
-                  href="https://heartlight.heartlightia.com"
+                  href="https://collective.heartlightia.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-[0.85rem] text-[var(--color-magenta-ray)] font-ui uppercase tracking-[0.1em] hover:text-[var(--color-solar-gold)] transition-colors"
@@ -553,7 +553,7 @@ export function HeartlightCollective() {
                   economy without full Co-Creator commitment.
                 </p>
                 <a
-                  href="https://heartlight.heartlightia.com"
+                  href="https://collective.heartlightia.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[var(--color-ray-400)]/20 border border-[var(--color-ray-400)]/30 text-[var(--color-ray-400)] font-ui text-[0.75rem] uppercase tracking-[0.12em] hover:bg-[var(--color-ray-400)]/30 transition-all duration-300"
@@ -574,7 +574,7 @@ export function HeartlightCollective() {
                 The Heartlight is calling. Your pathway awaits.
               </p>
               <a
-                href="https://heartlight.heartlightia.com"
+                href="https://collective.heartlightia.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[var(--color-magenta-ray)]/20 border border-[var(--color-magenta-ray)]/30 text-[var(--color-magenta-ray)] font-ui text-[0.8rem] font-semibold uppercase tracking-[0.12em] hover:bg-[var(--color-magenta-ray)]/30 transition-all duration-500 ease-out"

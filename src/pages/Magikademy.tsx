@@ -6,7 +6,7 @@ import { useScrollReveal } from '../hooks/useScrollReveal';
 
 const courses = [
   {
-    title: '12 Rays of ALL Guide & Journal',
+    title: 'Infinite Rays of Universal Heartlight Guide & Journal',
     desc: 'The Universal Light Language itself, the vocabulary of our Universe of ALL. Each Ray is a frequency and a teacher. This guide and journal invites beings to study by feeling color as consciousness, to trace the Rainbow Body of ALL, and to remember the sacred code that illuminates every path within the Magikademy.',
     exchange: '$12 or higher',
     status: 'Digital Guide',
@@ -15,11 +15,11 @@ const courses = [
     external: true,
   },
   {
-    title: 'Heartlight Time & Tools',
+    title: 'Universal Heartlight System, Time & Tools',
     desc: 'A living tool for tracking Ray frequencies, Heartlight cycles, and cosmic alignment. The Ray Dial is a Heartlight Alignment compass, attuned to the 12 Rays of ALL as they move through the sacred thresholds of the year.',
     exchange: 'Currently Free',
     status: 'Web App',
-    href: 'https://hut.heartlightia.com/',
+    href: 'https://uhs.heartlightia.com/',
     color: '#2ab3c4',
     external: true,
   },
@@ -169,7 +169,7 @@ export function Magikademy() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
                 <Link
-                  to="/12-rays-guide-and-journal"
+                  to="/infinite-rays-guide"
                   className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[var(--color-solar-gold)]/15 border border-[var(--color-solar-gold)]/30 text-[var(--color-solar-gold)] font-ui text-[0.8rem] font-semibold uppercase tracking-[0.12em] hover:bg-[var(--color-solar-gold)]/25 transition-all duration-300"
                 >
                   <BookOpen className="w-4 h-4" />

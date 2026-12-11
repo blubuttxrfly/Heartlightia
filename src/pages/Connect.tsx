@@ -210,7 +210,7 @@ export function Connect() {
                 </p>
 
                 <a
-                  href="https://heartlight.heartlightia.com/exchange"
+                  href="https://collective.heartlightia.com/exchange"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-3 rounded-xl bg-[var(--color-heartlight-green)]/15 border border-[var(--color-heartlight-green)]/30 text-[var(--color-heartlight-green)] font-ui text-[0.75rem] uppercase tracking-[0.12em] hover:bg-[var(--color-heartlight-green)]/25 hover:shadow-[0_0_25px_rgba(223,255,66,0.15)] transition-all duration-300 flex items-center justify-center gap-2"
@@ -250,7 +250,7 @@ export function Connect() {
                 </p>
 
                 <a
-                  href="https://heartlight.heartlightia.com/create-profile"
+                  href="https://collective.heartlightia.com/create-profile"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-3 rounded-xl bg-[var(--color-solar-gold)]/15 border border-[var(--color-solar-gold)]/30 text-[var(--color-solar-gold)] font-ui text-[0.75rem] uppercase tracking-[0.12em] hover:bg-[var(--color-solar-gold)]/25 hover:shadow-[0_0_25px_rgba(250,209,68,0.15)] transition-all duration-300 flex items-center justify-center gap-2"
@@ -293,7 +293,7 @@ export function Connect() {
               </p>
 
               <a
-                href="https://discord.gg/SVNFrqk8Mv"
+                href="https://discord.gg/w5XhrjzQE"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[#6455df] text-[var(--text-primary)] font-ui text-[0.8rem] font-semibold uppercase tracking-[0.12em] shadow-[0_0_20px_rgba(100,85,223,0.25)] hover:shadow-[0_0_35px_rgba(100,85,223,0.4)] hover:scale-[1.04] transition-all duration-300"
