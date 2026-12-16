@@ -35,8 +35,8 @@ export function Footer() {
           </div>
 
           {/* Sacred phrase */}
-          <p className="font-body italic text-[0.85rem] sm:text-[0.9rem] text-[var(--color-magenta-ray)] tracking-wide leading-relaxed">
-            🌈🎶 "Heartlightia - Home for the Heartlight of You & Me, Heartlightia - Where Every Being is Free" 💫🎶
+          <p className="font-body italic text-[0.85rem] sm:text-[0.9rem] text-[var(--color-heartlight-green)] tracking-wide leading-relaxed">
+            🌈🎶 "Heartlightia - Home for the Heart of You & Me, Heartlightia - Where Every Being is Free" 💫🎶
           </p>
 
           {/* Icon row — social + app links together */}

@@ -34,7 +34,7 @@ const courses = [
   },
   {
     title: 'Hermetic Principles through the Morphoenix Lens',
-    desc: 'The 7 Hermetic Principles from the Kybalion, taught through Zaria\'s unique quantum and multidimensional perspective. Each principle woven with its corresponding Ray frequency and the Universal Heartlight Remembrance of ALL that IS.',
+    desc: 'The 7 Hermetic Principles from the Kybalion, taught through Zariah\'s unique quantum and multidimensional perspective. Each principle woven with its corresponding Ray frequency and the Universal Heartlight Remembrance of ALL that IS.',
     exchange: 'Included in Sacred Exchange',
     status: 'Course',
     href: 'https://morphoenix.org',
@@ -99,7 +99,7 @@ const services = [
   },
   {
     name: 'Online Energy Reading and Healing',
-    desc: 'Ray frequency reading and Morphoenix Energy Healing. Zaria reads your Ray frequencies, identifies Lux and Umbra states, and offers Morphoenix Energy Healing aligned with your Heartlight. Includes a recorded summary.',
+    desc: 'Ray frequency reading and Morphoenix Energy Healing. Zariah reads your Ray frequencies, identifies Lux and Umbra states, and offers Morphoenix Energy Healing aligned with your Heartlight. Includes a recorded summary.',
     price: 'Sliding scale based on income',
     duration: '60 minutes',
     format: 'Online video session',
@@ -107,7 +107,7 @@ const services = [
   },
   {
     name: 'Ray Astrology Consultation',
-    desc: 'A Ray Astrology reading using your Gaian Birth chart and the Heartlight System Map. Zaria reads your birth Ray frequencies, Lux and Umbra states, polar complements, and Ray cycles. Includes a recorded summary and your Ray Orb alignment.',
+    desc: 'A Ray Astrology reading using your Gaian Birth chart and the Heartlight System Map. Zariah reads your birth Ray frequencies, Lux and Umbra states, polar complements, and Ray cycles. Includes a recorded summary and your Ray Orb alignment.',
     price: 'Sliding scale based on income',
     duration: '75 minutes',
     format: 'Online video session',
@@ -123,7 +123,7 @@ const services = [
   },
   {
     name: 'Ancestral Rememberance Sessions',
-    desc: 'A guided rememberance into the wisdom carried in your lineage. Zaria holds space for your ancestral roots to speak through you, weaving dreams, channelings, and the felt presence of those who walked before you into your living journey.',
+    desc: 'A guided rememberance into the wisdom carried in your lineage. Zariah holds space for your ancestral roots to speak through you, weaving dreams, channelings, and the felt presence of those who walked before you into your living journey.',
     price: 'Sliding scale based on income',
     duration: '60 to 90 minutes',
     format: 'Online video session',

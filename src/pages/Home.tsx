@@ -142,16 +142,16 @@ export function Home() {
                 About Heartlightia
               </h2>
               <p className="font-body text-[1.05rem] sm:text-[1.15rem] text-[var(--text-secondary)]/80 max-w-[650px] mx-auto leading-relaxed mb-8">
-                Heartlightia is a sovereign interdependent universal hub born from a remembrance that we are One with our Earth, one another, and our Universe of ALL that breathes with & through us. We sovereignly choose to be the change we wish to be on our Earth, collectively. This is a sanctuary for beings who feel the call to co-create an Earth-conscious regenerative world that honors ALL living beings as sacred and upheld by the <Link to="/codes" className="text-[var(--color-solar-gold)] hover:underline">12 Codes of ALL</Link>.
+                Heartlightia is a sovereign interdependent universal hub born from a remembrance that we are One with Gaia, one another, and the Universe of ALL. We sovereignly choose to be the change we wish to be, collectively. This is a sanctuary for beings who feel the call to co-create an Earth-honoring regenerative world that honors the sanctity of ALL living beings and live freely in peace, conscious authentic alignment, joy, and love.
               </p>
               <p className="font-body text-[1.05rem] sm:text-[1.15rem] text-[var(--text-secondary)]/80 max-w-[650px] mx-auto leading-relaxed mb-8">
                 Heartlightia is a place beings throughout time have envisioned. A network of communities where beings have their essentials assured, leading them to live life through a place of joy, flow, abundance and fulfillment. At Heartlightia, we are here to uphold the sanctity and thrival of living our absolute best dream lives with & for our Heartlight's Greatest & Highest Good.
               </p>
               <p className="font-body text-[1.05rem] sm:text-[1.15rem] text-[var(--text-secondary)]/80 max-w-[650px] mx-auto leading-relaxed mb-8">
-                Heartlightians are the change we wish to be in our world. If you feel the call to co-creating New Earth, feel free to join our Discord and Heartlight Collective to become a co-creator today. ALL beings who co-create from a place of authentic joy and conscious awareness are welcome & home with Heartlightia.
+                Heartlightians are the change we wish to be in our world. If you feel the call to co-creating New Earth, feel free to join our Discord and Heartlight Collective to become a co-creator today. Also email zariahmorphoenix@heartlightia.com to connect with Zariah Morphoenix who is the founder & co-creator of Heartlightia and Morphoenix Magikademy. ALL beings who co-create from a place of authentic joy and conscious awareness are welcome & home with Heartlightia.
               </p>
               <p className="font-body text-[1.05rem] sm:text-[1.15rem] text-[var(--text-glow)]/80 leading-relaxed text-center italic mb-10">
-                "Our wishes and dreams deserve to have a space to be seen, felt, and living."
+                "Dreams and wishes are beautiful. May they have a sacred sanctuary here to be a reality." - Zariah Morphoenix
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Link
@@ -193,11 +193,11 @@ export function Home() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {[
                 {
-                  name: 'Zaria Morphoenix',
-                  subtitle: 'Co-Creator of Heartlightia · they/she · Energy Healer & Reader · Artist of Life',
+                  name: 'Zariah Morphoenix',
+                  subtitle: 'Co-Creator of Heartlightia · she/they/Z · Energy Healer & Reader · Artist of Life',
                   location: 'Charlotte, North Carolina USA',
-                  bio: 'Multidimensional being, Energy healer, and who shares their visions & wishes of Heartlightia. Where ALL beings are sovereign, thriving, and living their absolute best dream lives.',
-                  image: '/z-portrait.jpg',
+                  bio: 'Multidimensional being, Energy healer, and founder who shares their visions & wishes of Heartlightia and Morphoenix Magikademy. Where ALL beings are sovereign, thriving, and living their absolute best dream lives.',
+                  image: '/zariah-morphoenix.jpeg',
                   color: '#fad144',
                 },
                 {

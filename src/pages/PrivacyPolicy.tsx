@@ -30,7 +30,7 @@ We do NOT collect: location data, browsing history outside of Heartlightia, biom
 • Stripe handles all payment processing with PCI-DSS Level 1 compliance — we never see your full card numbers
 • Relay secures our banking data with industry-standard encryption
 • We do not sell, trade, or rent your personal information to any third party
-• Access to donation and transaction records is limited to Zaria Morphoenix as steward of Heartlightia LLC`,
+• Access to donation and transaction records is limited to Zariah Morphoenix as steward of Heartlightia LLC`,
     },
     {
       icon: Globe,
@@ -173,7 +173,7 @@ We only share the minimum data necessary for each service to fulfill its role. N
               className="reveal text-center pt-8"
             >
               <p className="font-body text-[0.9rem] text-[var(--text-secondary)]/50 italic">
-                With Love of ALL that IS, this policy is stewarded by Zaria Morphoenix for Heartlightia LLC.
+                With Love of ALL that IS, this policy is stewarded by Zariah Morphoenix for Heartlightia LLC.
               </p>
             </motion.div>
           </div>

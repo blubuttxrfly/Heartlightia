@@ -48,12 +48,12 @@ export function Mission() {
                   </p>
                   <p className="text-[var(--color-solar-gold)]/90 italic">
                     With Love of ALL that IS,<br />
-                    Zaria Morphoenix
+                    Zariah Morphoenix
                   </p>
                   <div className="mt-3">
                     <img 
                       src="/AtlasSignature.png" 
-                      alt="Atlas Morphoenix Signature" 
+                      alt="Zariah Morphoenix Signature" 
                       className="h-16 w-auto opacity-90"
                     />
                   </div>
