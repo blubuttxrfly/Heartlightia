@@ -3,7 +3,7 @@ import { type NavItem } from '../types';
 export const NAV_ITEMS: NavItem[] = [
   { path: '/', label: 'Home', description: 'The gateway to Heartlightia' },
   { path: '/mission', label: 'Mission & Purpose', description: 'Why Heartlightia exists' },
-  { path: '/infinite-rays-guide', label: 'Infinite Rays Guide', description: 'The Living Guide' },
+  { path: '/curriculum', label: 'Curriculum', description: 'The Living Guide & Ray Frequencies' },
   { path: '/magikademy', label: 'Magikademy', description: 'Healing Arts Magik University' },
   { path: '/heartlight', label: 'Heartlight Collective', description: 'Living economy of Heartlightia' },
   { path: '/vision', label: 'Vision', description: 'The future of Heartlightia' },
@@ -54,9 +54,9 @@ export const QUICK_LINKS = [
   },
   {
     id: 'book',
-    title: 'Infinite Rays Guide & Journal',
-    description: 'The Living Guide',
-    url: '/infinite-rays-guide',
+    title: 'Morphoenix Curriculum',
+    description: 'The Living Guide & Ray Frequencies',
+    url: '/curriculum',
     icon: 'BookOpen',
     iconImage: '',
     rayColor: '#8b4fb5',

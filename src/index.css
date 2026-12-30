@@ -138,6 +138,9 @@ body {
 }
 
 .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  will-change: opacity, transform;
   animation: reveal-up 0.6s ease-out both;
   animation-play-state: paused;
 }

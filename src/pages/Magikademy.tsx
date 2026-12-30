@@ -11,7 +11,7 @@ const courses = [
     exchange: '$12 or higher',
     status: 'Digital Guide',
     href: 'https://ko-fi.com/s/8e4c472f06',
-    color: '#8b4fb5',
+    color: '#9c63c3',
     external: true,
   },
   {
@@ -20,7 +20,7 @@ const courses = [
     exchange: 'Currently Free',
     status: 'Web App',
     href: 'https://uhs.heartlightia.com/',
-    color: '#2ab3c4',
+    color: '#47cfe0',
     external: true,
   },
   {
@@ -29,7 +29,7 @@ const courses = [
     exchange: 'Free Introduction',
     status: 'Free Preview',
     href: 'https://morphoenix.org',
-    color: '#5a4a9e',
+    color: '#7969be',
     external: true,
   },
   {
@@ -38,7 +38,7 @@ const courses = [
     exchange: 'Included in Sacred Exchange',
     status: 'Course',
     href: 'https://morphoenix.org',
-    color: '#6366f1',
+    color: '#5b5ff8',
     external: true,
   },
   {
@@ -47,7 +47,7 @@ const courses = [
     exchange: 'Included in Sacred Exchange',
     status: 'Course',
     href: 'https://morphoenix.org',
-    color: '#3a9b6f',
+    color: '#5ec998',
     external: true,
   },
   {
@@ -56,7 +56,7 @@ const courses = [
     exchange: 'TBD',
     status: 'Coming Soon',
     href: null,
-    color: '#9b59b6',
+    color: '#a766c1',
     external: false,
   },
   {
@@ -65,7 +65,7 @@ const courses = [
     exchange: 'TBD',
     status: 'Coming Soon',
     href: null,
-    color: '#c4407a',
+    color: '#d2558c',
     external: false,
   },
   {
@@ -74,7 +74,7 @@ const courses = [
     exchange: 'TBD',
     status: 'Coming Soon',
     href: null,
-    color: '#d4b830',
+    color: '#e1c646',
     external: false,
   },
   {
@@ -83,7 +83,7 @@ const courses = [
     exchange: 'TBD',
     status: 'Coming Soon',
     href: null,
-    color: '#ff0099',
+    color: '#ff28a9',
     external: false,
   },
 ];
@@ -95,7 +95,7 @@ const services = [
     price: 'Free',
     duration: '20 minutes',
     format: 'Online video or phone',
-    color: '#dfff42',
+    color: '#deff41',
   },
   {
     name: 'Online Energy Reading and Healing',
@@ -103,7 +103,7 @@ const services = [
     price: 'Sliding scale based on income',
     duration: '60 minutes',
     format: 'Online video session',
-    color: '#3a9b6f',
+    color: '#5ec998',
   },
   {
     name: 'Ray Astrology Consultation',
@@ -111,7 +111,7 @@ const services = [
     price: 'Sliding scale based on income',
     duration: '75 minutes',
     format: 'Online video session',
-    color: '#5a4a9e',
+    color: '#7969be',
   },
   {
     name: 'Heartlight Spiritual Guidance',
@@ -119,7 +119,7 @@ const services = [
     price: 'Sliding scale based on income',
     duration: '45 to 60 minutes per session',
     format: 'Online video or phone',
-    color: '#8b4fb5',
+    color: '#9c63c3',
   },
   {
     name: 'Ancestral Rememberance Sessions',
@@ -127,7 +127,7 @@ const services = [
     price: 'Sliding scale based on income',
     duration: '60 to 90 minutes',
     format: 'Online video session',
-    color: '#9b59b6',
+    color: '#a766c1',
   },
 ];
 
@@ -169,7 +169,7 @@ export function Magikademy() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
                 <Link
-                  to="/infinite-rays-guide"
+                  to="/curriculum"
                   className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-[var(--color-solar-gold)]/15 border border-[var(--color-solar-gold)]/30 text-[var(--color-solar-gold)] font-ui text-[0.8rem] font-semibold uppercase tracking-[0.12em] hover:bg-[var(--color-solar-gold)]/25 transition-all duration-300"
                 >
                   <BookOpen className="w-4 h-4" />

@@ -11,7 +11,7 @@ const Mission   = lazy(() => import('./pages/Mission').then(m => ({ default: m.M
 const Vision    = lazy(() => import('./pages/Vision').then(m => ({ default: m.Vision })));
 const Broadcast = lazy(() => import('./pages/Broadcast').then(m => ({ default: m.Broadcast })));
 const HeartlightCollective = lazy(() => import('./pages/HeartlightCollective').then(m => ({ default: m.HeartlightCollective })));
-const AtlasOfAll = lazy(() => import('./pages/AtlasOfAll').then(m => ({ default: m.AtlasOfAll })));
+const Curriculum = lazy(() => import('./pages/Curriculum').then(m => ({ default: m.Curriculum })));
 const Magikademy = lazy(() => import('./pages/Magikademy').then(m => ({ default: m.Magikademy })));
 const Ledger    = lazy(() => import('./pages/Ledger').then(m => ({ default: m.Ledger })));
 const Codes      = lazy(() => import('./pages/Codes').then(m => ({ default: m.Codes })));
@@ -25,8 +25,9 @@ function AnimatedRoutes() {
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Home />} />
         <Route path="/mission" element={<Mission />} />
-        <Route path="/infinite-rays-guide" element={<AtlasOfAll />} />
-        <Route path="/12-rays-guide-and-journal" element={<Navigate to="/infinite-rays-guide" replace />} />
+        <Route path="/curriculum" element={<Curriculum />} />
+        <Route path="/infinite-rays-guide" element={<Navigate to="/curriculum" replace />} />
+        <Route path="/12-rays-guide-and-journal" element={<Navigate to="/curriculum" replace />} />
         <Route path="/magikademy" element={<Magikademy />} />
         <Route path="/vision" element={<Vision />} />
         <Route path="/broadcast" element={<Broadcast />} />
@@ -52,7 +53,10 @@ function App() {
             <Header />
             <Suspense fallback={
               <main className="flex-1 flex items-center justify-center">
-                <div className="w-8 h-8 rounded-full border-2 border-[var(--color-solar-gold)]/30 border-t-[var(--color-solar-gold)] animate-spin" />
+                <div
+                  className="w-5 h-5 rounded-full bg-[var(--color-solar-gold)]/30"
+                  style={{ animation: 'aura-pulse 1.4s ease-in-out infinite' }}
+                />
               </main>
             }>
               <AnimatedRoutes />

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
-export function AtlasOfAll() {
+export function Curriculum() {
   useScrollReveal();
   return (
     <PageTransition>
